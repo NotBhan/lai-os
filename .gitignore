@@ -1,0 +1,31 @@
+```gitignore
+# Dependencies
+node_modules/
+
+# Rust
+target/
+
+# Build Output
+dist/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+.zed/
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+```
